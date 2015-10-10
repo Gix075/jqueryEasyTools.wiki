@@ -16,19 +16,11 @@ tool/easy-readmore/dist/
 <div class="readmore-wrapper">
     <h3>ReadMore Example</h3>
     <p>
-        Lorem ipsum dolor si amet, Lorem ipsum dolor si amet, Lorem ipsum dolor si amet<br>
-        Lorem ipsum dolor si amet, Lorem ipsum dolor si amet, Lorem ipsum dolor si amet<br>
-        Lorem ipsum dolor si amet, Lorem ipsum dolor si amet, Lorem ipsum dolor si amet<br>
-        Lorem ipsum dolor si amet, Lorem ipsum dolor si amet, Lorem ipsum dolor si amet<br>
-        Lorem ipsum dolor si amet, Lorem ipsum dolor si amet, Lorem ipsum dolor si amet<br>
+        Visible Content
         <a href="#" class="readmore open">Read More</a>
     </p>
     <p class="readmore-hidden">
-        Lorem ipsum dolor si amet, Lorem ipsum dolor si amet, Lorem ipsum dolor si amet<br>
-        Lorem ipsum dolor si amet, Lorem ipsum dolor si amet, Lorem ipsum dolor si amet<br>
-        Lorem ipsum dolor si amet, Lorem ipsum dolor si amet, Lorem ipsum dolor si amet<br>
-        Lorem ipsum dolor si amet, Lorem ipsum dolor si amet, Lorem ipsum dolor si amet<br>
-        Lorem ipsum dolor si amet, Lorem ipsum dolor si amet, Lorem ipsum dolor si amet<br>
+        Hidden content
         <a href="#" class="readmore close">Close</a>
     </p>
 </div>
