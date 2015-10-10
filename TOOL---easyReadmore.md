@@ -31,3 +31,11 @@ $(document).on('ready', function() {
     easyReadmore();
 });
 ```
+## Parameters
+
+| Name | Type | Default | Description |
+| ---- | ---- | ------- | ----------- |
+| **btnClass** | [STRING] | ".readmore" | *The readmore button class* |
+| **hideOpenBtn** | [BOOL] | true | *If setted on true the readmore button will be hidden after click* |
+| **ease** | [STRING] | "swing" | *Animation easing.<br>If want use a custom ease you need to include jquery.easing.x.x.js plugin.<br>jQuery easing is included in easyReadmore.pack.min.js* |
+| **speed** | [NUMBER] | 300 | *Animation speed in milliseconds* |
