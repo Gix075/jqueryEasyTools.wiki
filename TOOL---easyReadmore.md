@@ -4,7 +4,7 @@
 
 ```html
 <script src="jquery.min.js"></script>
-<script src="[path-to]/easy-readmore/dist/js/easyReadmore.min.js"></script>
+<script src="[path-to]/easy-readmore/dist/js/easyReadmore.pack.min.js"></script>
 ```
 
 ### Markup
