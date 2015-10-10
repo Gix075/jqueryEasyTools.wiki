@@ -1,5 +1,9 @@
 # USAGE
 
+**easyReadmore** is included in *jqueryEasyTools* pack, but can use it also in "stand-alone" mode installing only the files inside the directory:
+```
+tool/easy-readmore/dist/
+```
 ### Installation
 
 ```html
