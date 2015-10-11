@@ -1,0 +1,39 @@
+**easyAjaxSpinner** is a light version of jqueryIntroLoader plugin.<br>
+This tool can help you to build a simple spinner (based on Spin.js) that you can start and stop as you need.
+# USAGE
+This tool is included on *jqueryEasyTools* but you can use it also in "stand alone" mode, installing only its javascript and css code.
+
+### Dependencies
+**easyAjaxSpinner** needs **Spin.js** to work.<br>
+We provide a minified production tool version that include Spin.js: **_easyAjaxSpinner.pack.min.js_**
+
+## Installation
+
+```html
+<link rel="stylesheet" href="tools/easy-ajax-spinner/dist/css/easyAjaxSpinner.min.css" />
+<script src="jquery.min.js"></script>
+<script src="tools/easy-ajax-spinner/dist/js/easyAjaxSpinner.pack.min.js"></script>
+```
+
+## Markup
+Place a DOM element in your page that will be the main container for the spinner. Best pratic is assign an univocal ID to the element:
+```html
+<div id="ajaxSpinner"></div>
+```
+
+## Javascript
+At last initialize *easyAjaxSpinner* in this way:
+```javascript
+var spinner = new easyAjaxSpinner(spinnerOptionsObject);
+```
+### Methods
+Once *easyAjaxSpinner* is initialized, you can use class methods to start and stop the spinner.<br>
+
+#### Start
+```javascript
+spinner.start();
+```
+#### Stop
+```javascript
+spinner.stop();
+```
