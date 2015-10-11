@@ -24,7 +24,7 @@ Initialize easyCookies
     // =================================
     var writeOpts = {
         name: "CookieName",
-        value: "",
+        value: "CookieValue",
         expires: 30,
         callback: function(result) {
             [...]
