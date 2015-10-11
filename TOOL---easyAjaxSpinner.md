@@ -10,9 +10,9 @@ We provide a minified production tool version that include Spin.js: **_easyAjaxS
 ## Installation
 
 ```html
-<link rel="stylesheet" href="tools/easy-ajax-spinner/dist/css/easyAjaxSpinner.min.css" />
+<link rel="stylesheet" href="css/easyAjaxSpinner.min.css" />
 <script src="jquery.min.js"></script>
-<script src="tools/easy-ajax-spinner/dist/js/easyAjaxSpinner.pack.min.js"></script>
+<script src="js/easyAjaxSpinner.pack.min.js"></script>
 ```
 
 ## Markup
