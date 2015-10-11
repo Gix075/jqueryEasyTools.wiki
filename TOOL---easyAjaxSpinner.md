@@ -26,14 +26,26 @@ At last initialize *easyAjaxSpinner* in this way:
 ```javascript
 var spinner = new easyAjaxSpinner(spinnerOptionsObject);
 ```
+##### Option Object
+```javascript
+options: {
+    fadeOutTime: '',
+    delay: '',
+    zIndex: 1000,
+    spinJs: {
+        [all allowed Spin.js options]
+    }
+}
+
+```
 ### Methods
 Once *easyAjaxSpinner* is initialized, you can use class methods to start and stop the spinner.<br>
 
-#### Start
+##### Start
 ```javascript
 spinner.start();
 ```
-#### Stop
+##### Stop
 ```javascript
 spinner.stop();
 ```
