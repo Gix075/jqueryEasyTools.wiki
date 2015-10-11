@@ -4,7 +4,7 @@ This tool can help you to build a simple spinner (based on Spin.js) that you can
 This tool is included on *jqueryEasyTools* but you can use it also in "stand alone" mode, installing only its javascript and css code.
 
 ### Dependencies
-**easyAjaxSpinner** needs **Spin.js** to work.<br>
+**easyAjaxSpinner** needs [**Spin.js**](http://spin.js.org/) to work.<br>
 We provide a minified production tool version that include Spin.js: **_easyAjaxSpinner.pack.min.js_**
 
 ## Installation
