@@ -32,6 +32,8 @@ Initialize easyCookies
     }
     cookies.writeCookie(writeOpts);
 ```
+##### Session Cookie
+If you want set a session cookie, simply leave empty the parameter **expires: ""**
 
 #### .readCookie()
 ``` javascript    
