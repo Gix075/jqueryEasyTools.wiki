@@ -48,7 +48,7 @@ Once *easyAjaxSpinner* is initialized, you can use class methods to start and st
 
 ##### Start
 ```javascript
-spinner.start();
+spinner.start(element); // element is a DOM element [STRING]
 ```
 ##### Stop
 ```javascript
