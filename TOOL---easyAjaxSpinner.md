@@ -27,13 +27,16 @@ At last initialize *easyAjaxSpinner* in this way:
 var spinner = new easyAjaxSpinner(spinnerOptionsObject);
 ```
 ##### Option Object
+Spinner options (with default values)
 ```javascript
 options: {
-    fadeOutTime: '',
-    delay: '',
-    zIndex: 1000,
+    speedIn: 300, // fadeIn speed [NUMBER]
+    speedOut: 300, // fadeOut speed [NUMBER]
+    delayIn: 0, // delay time before fadeIn [NUMBER]
+    delayOut: 0, // delay time before fadeOut [NUMBER]
+    zIndex: 1000, // spinner element css z-index [NUMBER]
     spinJs: {
-        [all allowed Spin.js options]
+        // all allowed Spin.js options [OBJECT]
     }
 }
 
