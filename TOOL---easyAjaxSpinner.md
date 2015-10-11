@@ -48,11 +48,11 @@ Once *easyAjaxSpinner* is initialized, you can use class methods to start and st
 
 ##### Start
 ```javascript
-spinner.start(element); 
-// element is a DOM element that you want start as spinner [STRING]
+spinner.start('#element'); 
+// '#element' is the DOM element that you want start as spinner 
 ```
 ##### Stop
 ```javascript
-spinner.stop(element); 
-// element is the DOM element that you want stop [STRING]
+spinner.stop('#element'); 
+// '#element' is the DOM element that you want stop 
 ```
