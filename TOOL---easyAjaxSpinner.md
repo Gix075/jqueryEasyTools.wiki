@@ -24,12 +24,14 @@ Place a DOM element in your page that will be the main container for the spinner
 ## Javascript
 At last initialize *easyAjaxSpinner* in this way:
 ```javascript
-var spinner = new easyAjaxSpinner(spinnerOptionsObject);
+var spinner = new easyAjaxSpinner(params);
 ```
-##### Option Object
-Spinner options (with default values)
+##### Options
+To pass some custom parameters you simply need and object like the following one.<br>
+
 ```javascript
-options: {
+// spinner options object with default values
+params: {
     speedIn: 300, // fadeIn speed [NUMBER]
     speedOut: 300, // fadeOut speed [NUMBER]
     delayIn: 0, // delay time before fadeIn [NUMBER]
