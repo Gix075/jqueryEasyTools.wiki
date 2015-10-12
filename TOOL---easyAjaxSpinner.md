@@ -37,6 +37,7 @@ params: {
     delayIn: 0, // delay time before fadeIn [NUMBER]
     delayOut: 0, // delay time before fadeOut [NUMBER]
     zIndex: 1000, // spinner element css z-index [NUMBER]
+    cssClass: "default", // css class [STRING]
     spinJs: {
         // all allowed Spin.js options [OBJECT]
     }
