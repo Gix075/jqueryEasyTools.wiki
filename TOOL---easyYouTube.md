@@ -1,6 +1,10 @@
 # USAGE
 
-This tool is included on jqueryEasyTools but you can use it also in "stand alone" mode, installing only its javascript code.
+**easyYouTube** is included in jqueryEasyTools pack, but can use it also in "stand-alone" mode installing only the files inside the directory:
+
+`
+tools/easy-youtube/dist/
+`
 
 ## Installation
 ```html
