@@ -40,7 +40,8 @@ params: {
     cssClass: "default", // css class [STRING]
     spinJs: {
         // all allowed Spin.js options [OBJECT]
-    }
+    },
+    onAfter: function() {...} // callback function
 }
 
 ```
