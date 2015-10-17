@@ -41,24 +41,24 @@ params: {
     spinJs: {
         // all allowed Spin.js options [OBJECT]
     },
-    // WARNING: callbacks function will be added on the next releases
-    onAfterInit: function() {...}, // [FUNCTION]
-    onAfterIn: function() {...}, // [FUNCTION]
-    onAfterOut: function() {...}, // [FUNCTION]
-    onAfterDestroy: function() {...} // [FUNCTION]
+    onAfterInit: function() {...}, // [FUNCTION] (require > v0.9.0)
+    onAfterIn: function() {...}, // [FUNCTION] (require > v0.9.0)
+    onAfterOut: function() {...}, // [FUNCTION] (require > v0.9.0)
+    onAfterDestroy: function() {...} // [FUNCTION] (require > v0.9.0)
 }
-
 ```
+**onAfterIn**, **onAfterOut** and **onAfterDestroy** functions can be overwitten on .start() and .stop() methods.
+
 ### Methods
 Once *easyAjaxSpinner* is initialized, you can use class methods to start and stop the spinner.<br>
 
 ##### Start
 ```javascript
-spinner.start('#element'); 
+spinner.start('#element',onAfterIn); 
 // '#element' is the DOM element that you want start as spinner 
 ```
 ##### Stop
 ```javascript
-spinner.stop('#element'); 
+spinner.stop('#element',onAfterOut,onAfterDestroy); 
 // '#element' is the DOM element that you want stop 
 ```
