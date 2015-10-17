@@ -41,7 +41,11 @@ params: {
     spinJs: {
         // all allowed Spin.js options [OBJECT]
     },
-    onAfter: function() {...} // callback function
+    // WARNING: callbacks function will be added on the next releases
+    onAfterInit: function() {...}, // [FUNCTION]
+    onAfterIn: function() {...}, // [FUNCTION]
+    onAfterOut: function() {...}, // [FUNCTION]
+    onAfterDestroy: function() {...} // [FUNCTION]
 }
 
 ```
