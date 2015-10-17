@@ -1,6 +1,14 @@
 # jQueryEasyTool
 Welcome to the **jqueryEasyTools wiki**!
 
+```html
+<script src="jqueryEasyTools/dist/css/jqueryEasyTools.min.css"></script>
+<script src="jquery.min.js"></script>
+<script src="jqueryEasyTools/dist/js/jqueryEasyTools.pack.min.js"></script>
+```
+
+Once you have jqueryEasyTools installed you can use all tools. 
+
 | TOOL | WIKI | CODE |
 | ---- | ---- | ---- |
 | easyAjaxSpinner | [Documentation](https://github.com/Gix075/jqueryEasyTools/wiki/TOOL---easyAjaxSpinner) | [Code](https://github.com/Gix075/jqueryEasyTools/tree/master/tools/easy-ajax-spinner)
