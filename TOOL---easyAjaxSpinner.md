@@ -41,10 +41,10 @@ params: {
     spinJs: {
         // all allowed Spin.js options [OBJECT]
     },
-    onAfterInit: function() {...}, // [FUNCTION] (require > v0.9.0)
-    onAfterIn: function() {...}, // [FUNCTION] (require > v0.9.0)
-    onAfterOut: function() {...}, // [FUNCTION] (require > v0.9.0)
-    onAfterDestroy: function() {...} // [FUNCTION] (require > v0.9.0)
+    onAfterInit: function() {...}, // [FUNCTION] (require > v0.8.1)
+    onAfterIn: function() {...}, // [FUNCTION] (require > v0.8.1)
+    onAfterOut: function() {...}, // [FUNCTION] (require > v0.8.1)
+    onAfterDestroy: function() {...} // [FUNCTION] (require > v0.8.1)
 }
 ```
 **onAfterIn**, **onAfterOut** and **onAfterDestroy** functions can be overwitten on .start() and .stop() methods.
