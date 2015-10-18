@@ -20,6 +20,12 @@ You can use *easySmoothScroll* simply adding **".scroll"** class to a link eleme
 <section id="targetId">...</div>
 ```
 
+### The "BackTop" button
+To generate a "backTop" (page scroll to top) button simply add a link with the attribute *href="#"* and assign a class named **".back-top"**. 
+```html
+<a href="#" class="back-top">Back to Top Link</a>
+```
+
 ## Customize
 It's possible to customize **speed**, **offset** and **class names** by function options.
 
@@ -33,4 +39,10 @@ $(document).ready(function(){
     });
 });
 ```
- 
+
+### Customizing with data attributes
+
+You can overwrite your global options *speed* and *offset* on each link simply using data attributes: **data-speed=""** and **data-offset=""**
+```html
+<a href="#targetId" class="scroll" data-speed="500" data-offset="100">SmootScroll Link</a>
+``` 
