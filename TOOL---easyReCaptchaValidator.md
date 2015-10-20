@@ -56,3 +56,11 @@ var reCaptchaParamas = {
     }
 }
 ```
+
+## 3) Markup
+
+Place a DIV as ReCaptcha container.
+
+```html
+<div id="recaptchaBox"></div>
+```
