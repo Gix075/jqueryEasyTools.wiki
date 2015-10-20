@@ -56,6 +56,9 @@ var reCaptchaParamas = {
     }
 }
 ```
+#### Callbacks
+Callbacks function are launched after each ReCaptcha validation. There are two different callbacks called **"success"** and **"error"**.<br>
+As expected, *success* function will executed only if validation process was succesfully passed; *error* function will executed only after a failed validation.
 
 ## 3) Markup
 
@@ -63,4 +66,23 @@ Place a DIV as ReCaptcha container.
 
 ```html
 <div id="recaptchaBox"></div>
+```
+
+## 4) Using Methods
+In order to use class methods, you need to initialize tool using configuration object as argument:
+```javascript
+reCap = new reCaptchaValidator(reCaptchaParamas);
+```
+Then it's possible to use methods **.getCaptcha()** and **.validateCaptcha()** to load and validate ReCaptcha.
+Both of methods require the ReCaptcha wrapper id as argument
+
+```javascript
+$(window).on('load', function() {
+    reCap = new reCaptchaValidator(reCaptchaParamas);
+    reCap.getCaptcha('recaptchaBox');
+    $('#startRecaptcha').on('click', function(e) {
+        e.preventDefault();
+        reCap.validateCaptcha('recaptchaBox');
+    });
+});
 ```
