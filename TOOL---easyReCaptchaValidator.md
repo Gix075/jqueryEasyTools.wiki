@@ -17,12 +17,42 @@ In order to install and use this tool, register your domain at [https://www.goog
 **Note that the demo page will not work without a correct configuration.**
 
 
-## Installation
-
-Include the following javascript files. Remember that Google ReCaptcha API and jQuery are required!
+## 1) Installation
+Edit your page and include the following javascript files. Remember that Google ReCaptcha API and jQuery are required!
 
 ```html
 <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 <script src="//code.jquery.com/jquery-1.11.3.min.js"></script>
 <script src="js/easyReCaptchaValidator.js"></script>
+```
+
+## 2) Configuration
+
+Configuration is a very important step. Without a right configuration easyReCaptchaValidator will not work.
+
+### PHP Configuration
+Open file **php/easyReCaptchaValidator.php** and edit the var **$secretKey** value with your own secret key 
+```php
+// Place here your ReCaptcha Secret Key
+$secretKey = ""; 
+```
+
+### Javascript Configuration
+Edit your page placing a javascript object with your own configuration:
+
+```javascript
+var reCaptchaParamas = {
+    publicKey: "", // place here your public key
+    theme: "dark",
+    debug: true, 
+    phpValidator: 'php/easyReCaptchaValidator.php', 
+    callbacks: {
+        success: function() {
+            ...
+        },
+        error: function() {
+            ...
+        }
+    }
+}
 ```
