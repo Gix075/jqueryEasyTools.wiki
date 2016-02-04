@@ -33,7 +33,7 @@ Initialize easyCookies
     cookies.writeCookie(writeOpts);
 ```
 ##### Session Cookie
-If you want set a session cookie, simply leave empty the parameter **expires: ""**
+If you want write a session cookie, simply set the *"expires"* parameter to *0* ( **expires: 0** )
 
 #### .readCookie()
 ``` javascript    
