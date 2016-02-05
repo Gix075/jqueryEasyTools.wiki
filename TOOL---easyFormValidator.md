@@ -50,3 +50,8 @@ $(document).on('ready', function() {
 
 });
 ```
+## How it works
+
+This script controls all input and radio, checkbox, select and textareas that have assigned the class **.validate**.
+The first check is about required fields that means that if an input has the validate class it can't be leaved empty.
+Input as type="password", type="email" and type="tel" can be validated also about the value. The email field will be validated checking if the contents is formatted as a valid email address (xxxx@xxx.xx) 
