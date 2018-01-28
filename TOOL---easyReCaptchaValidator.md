@@ -71,14 +71,14 @@ Place a DIV as ReCaptcha container.
 ## 4) Using Methods
 In order to use class methods, you need to initialize tool using configuration object as argument:
 ```javascript
-reCap = new reCaptchaValidator(reCaptchaParamas);
+var reCap = new reCaptchaValidator(reCaptchaParamas);
 ```
 Then it's possible to use methods **.getCaptcha()** and **.validateCaptcha()** to load and validate ReCaptcha.
 Both of methods require the ReCaptcha wrapper id as argument
 
 ```javascript
 $(window).on('load', function() {
-    reCap = new reCaptchaValidator(reCaptchaParamas);
+    var reCap = new reCaptchaValidator(reCaptchaParamas);
     reCap.getCaptcha('recaptchaBox');
     $('#startRecaptcha').on('click', function(e) {
         e.preventDefault();
